@@ -1,4 +1,13 @@
-# agentic-starter-ts
+# Agentic Starter TS (legacy)
+
+> [!IMPORTANT]
+> This repository preserves the original starter and its history. For new projects and selective adoption, use [Agentic Starter TS](https://github.com/SaschaBrunnerCH/agentic-starter-ts).
+>
+> **Existing clones:** The new starter has a separate Git history. Once this repository moves to `agentic-starter-ts-legacy`, update the original clone’s remote before fetching or pushing. If your remote is named `origin` and uses HTTPS, run
+>
+> ```sh
+> git remote set-url origin https://github.com/SaschaBrunnerCH/agentic-starter-ts-legacy.git
+> ```
 
 A repository template for agent-driven TypeScript development, including graphics applications. The replaceable example draws a blueprint world with native WebGL2 and WebGPU. A repository created from it is independent of the template and starts with defined workflows and working gates, whichever agent does the work: GitHub Copilot, Codex, Claude Code, Gemini CLI, Pi, Hermes Agent or another that reads `AGENTS.md`.
 
